@@ -1,0 +1,136 @@
+/**
+ * Clinic Category Pages - Shared Styles
+ * Used by: Dental clinics, Eye clinics, Cosmetic clinics, Orthopedic clinics, Private hospitals
+ */
+
+/* Font & Color Variables */
+:root {
+  --clinic-default-font: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --clinic-heading-font: "Nunito", sans-serif;
+  --clinic-default-color: #444444;
+  --clinic-heading-color: #012970;
+  --clinic-accent-color: #4154f1;
+  --clinic-secondary-accent: #4154f1;
+  --clinic-background-color: #ffffff;
+  --clinic-surface-color: #ffffff;
+}
+
+body.clinic-category-page {
+  font-family: var(--clinic-default-font);
+  color: var(--clinic-default-color);
+  background: var(--clinic-background-color);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+body.clinic-category-page h1,
+body.clinic-category-page h2,
+body.clinic-category-page h3,
+body.clinic-category-page h4,
+body.clinic-category-page h5,
+body.clinic-category-page h6 {
+  font-family: var(--clinic-heading-font);
+  color: var(--clinic-heading-color);
+}
+
+/* Clinic Section */
+.clinic-section {
+  padding: 60px 0;
+}
+
+.clinic-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.clinic-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.clinic-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.clinic-image {
+  width: 300px;
+  height: 300px;
+  margin-right: 40px;
+  flex-shrink: 0;
+}
+
+.clinic-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 5px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.clinic-content h2 {
+  font-size: 28px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.clinic-content p {
+  font-size: 16px;
+  color: var(--clinic-default-color);
+  margin-bottom: 30px;
+  opacity: 0.8;
+}
+
+.clinic-content .btn {
+  font-family: var(--clinic-heading-font);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 30px;
+  border-radius: 50px;
+  text-transform: uppercase;
+  margin-right: 10px;
+  transition: background 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.clinic-content .btn-primary {
+  background: var(--clinic-accent-color);
+  color: #fff;
+  border: none;
+}
+
+.clinic-content .btn-primary:hover {
+  background: #2e3db8;
+  color: #fff;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .clinic-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .clinic-image {
+    width: 100%;
+    max-width: 300px;
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+
+  .clinic-content h2 {
+    font-size: 24px;
+  }
+
+  .clinic-content p {
+    font-size: 14px;
+  }
+}
+

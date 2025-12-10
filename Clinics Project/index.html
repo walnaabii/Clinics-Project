@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Index - Devin Bootstrap Template</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Questrial:wght@400&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/search.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Devin
+  * Template URL: https://bootstrapmade.com/devin-bootstrap-template/
+  * Updated: Jul 23 2025 with Bootstrap v5.3.7
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.webp" alt=""> -->
+        <h1 class="sitename">ClinicHub</h1>
+      </a>
+
+      <div class="d-flex align-items-center">
+        <!-- Search Bar -->
+        <div class="search-container position-relative d-none d-md-block">
+          <form id="searchForm" class="d-flex align-items-center">
+            <input type="text" id="searchInput" class="form-control me-2" placeholder="Search clinics..." autocomplete="off">
+            <button type="submit" class="btn btn-primary">
+              <i class="bi bi-search"></i>
+            </button>
+          </form>
+          <div id="searchResults" class="search-results position-absolute d-none"></div>
+        </div>
+
+        <nav id="navmenu" class="navmenu">
+          <ul id="nav-items">
+            <li><a href="#hero" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">All clinics</a></li>
+            <li><a href="#contact">Contact</a></li>
+
+            <!-- Will be filled by JavaScript -->
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <div class="hero-content">
+              <h1>ClinicHub</h1>
+              <p>"Your health journey starts here — explore local clinics with ease."</p>
+              
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-image">
+              <img src="assets/img/ChatGPT Image Oct 3, 2025, 01_43_50 PM.png" class="img-fluid floating" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- Clients Section -->
+    <section id="clients" class="clients section">
+
+      <div class="container">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 2,
+                  "spaceBetween": 40
+                },
+                "480": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 60
+                },
+                "640": {
+                  "slidesPerView": 4,
+                  "spaceBetween": 80
+                },
+                "992": {
+                  "slidesPerView": 6,
+                  "spaceBetween": 120
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper align-items-center">
+            <div class="swiper-slide"><img src="assets/img/teeth2.jpeg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/Beautification2.jpeg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/eye2.jpeg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/hospital2.jpeg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/Physical therapy1.jpeg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/Beautification.jpeg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/eye1.jpeg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/hospital1.jpeg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/Physical therapy.jpeg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/teeth1.jpeg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/Beautification1.jpeg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/hospital.jpeg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/teeth.jpeg" class="img-fluid" alt=""></div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Clients Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container">
+
+        <div class="row align-items-center">
+
+          <!-- Image Column -->
+          <div class="col-lg-6">
+            <div class="about-image">
+              <img src="assets/img/عن-عيادات-مصر.png" alt="About" class="img-fluid">
+            </div>
+          </div>
+
+          <!-- Content Column -->
+          <div class="col-lg-6">
+            <div class="content">
+              <h2>Empowering Your Vision With Quality, Creativity, and Trust</h2>
+              <p class="lead">Welcome to our platform — a space designed to bring ideas to life and connect you with services that prioritize excellence, reliability, and innovation.</p>
+
+              <p>We are committed to delivering solutions that meet your expectations and enhance your experience. Through a blend of modern tools, professional expertise, and dedicated teamwork, we aim to provide a platform where quality and convenience come together seamlessly.</p>
+
+              <!-- Stats Row -->
+              <div class="stats-row">
+                <div class="stat-item">
+                  <h3><span data-purecounter-start="0" data-purecounter-end="10" data-purecounter-duration="1" class="purecounter"></span>+</h3>
+                  <p>Partner Clinics</p>
+                </div>
+                <div class="stat-item">
+                  <h3><span data-purecounter-start="0" data-purecounter-end="12" data-purecounter-duration="1" class="purecounter"></span>+</h3>
+                  <p>Years Experience</p>
+                </div>
+                <div class="stat-item">
+                  <h3><span data-purecounter-start="0" data-purecounter-end="98" data-purecounter-duration="1" class="purecounter"></span>%</h3>
+                  <p>Client Satisfaction</p>
+                </div>
+              </div><!-- End Stats Row -->
+
+              <!-- CTA Button -->
+              
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+      <!-- Section Title -->
+      <div class="container section-title">
+        <h2>All clinics</h2>
+        <p>We offer a directory of small clinics to help you access the healthcare that's right for you.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fa-solid fa-stethoscope"></i>
+              </div>
+              <h3>Private hospitals</h3>
+              
+              <a href="Private hospitals.html" class="service-link">
+                View Clinics
+
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div><!-- End Service Card -->
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-eye"></i>
+              </div>
+              <h3>Eye clinics</h3>
+              
+              <a href="Eye clinics.html" class="service-link">
+                View Clinics
+
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div><!-- End Service Card -->
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-bone"></i>
+              </div>
+              <h3>Orthopedic and physiotherapy clinics</h3>
+              
+              <a href="Orthopedic and physiotherapy clinics.html" class="service-link">
+                View Clinics
+
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div><!-- End Service Card -->
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-syringe"></i>
+              </div>
+              <h3>Cosmetic clinics</h3>
+              
+              <a href="Cosmetic clinics.html" class="service-link">
+                View Clinics
+
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div><!-- End Service Card -->
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-tooth"></i>
+              </div>
+              <h3>Dental clinics</h3>
+              
+              <a href="Dental clinics.html" class="service-link">
+                View Clinics
+
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div><!-- End Service Card -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Services Section -->
+
+    
+
+  </main>
+
+  <footer id="footer" class="footer position-relative light-background">
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <div class="copyright">
+              <p>© <span>2025</span> <strong class="px-1 sitename">MyWebsite</strong> <span>Zainab Salim Al-Nahdi</span></p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            
+            <div class="credits">
+              <!-- All the links in the footer should remain intact. -->
+              <!-- You can delete the links only if you've purchased the pro version. -->
+              <!-- Licensing information: https://bootstrapmade.com/license/ -->
+              <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/search.js"></script>
+<script>
+  // Load user authentication status
+  async function loadAuthStatus() {
+    const nav = document.getElementById("nav-items");
+    const user = ClinicHubAPI.getCurrentUser();
+
+    if (user && ClinicHubAPI.isAuthenticated()) {
+      // Verify token is still valid
+      try {
+        await ClinicHubAPI.auth.getCurrentUser();
+        nav.innerHTML += `
+          <li><a href="#" class="disabled fw-bold">Welcome, ${user.name}</a></li>
+          <li><a href="#" onclick="logout()" class="text-danger">Logout</a></li>
+        `;
+      } catch (error) {
+        // Token expired or invalid, clear and show login
+        ClinicHubAPI.auth.logout();
+        showLoginLinks(nav);
+      }
+    } else {
+      showLoginLinks(nav);
+    }
+  }
+
+  function showLoginLinks(nav) {
+    nav.innerHTML += `
+      <li><a href="login.html">Login</a></li>
+      <li><a href="register.html" class="btn btn-primary text-white px-3 py-1 rounded-pill">Register</a></li>
+    `;
+  }
+
+  function logout() {
+    ClinicHubAPI.auth.logout();
+    alert("Logged out successfully.");
+    window.location.reload();
+  }
+
+  // Initialize on page load
+  loadAuthStatus();
+</script>
+
+</body>
+
+</html>
